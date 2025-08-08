@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "48800217786",
+    "project_id": "smart-to-do-app-910fa",
+    "storage_bucket": "smart-to-do-app-910fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:48800217786:android:83ad79dc79782bebb8e083",
+        "android_client_info": {
+          "package_name": "com.example.smart_todo_v1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALpczbCIO7OwWzZ0rr0IoAywIcZRWtkVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
